@@ -1,0 +1,11 @@
+{% extends "global/Page.html" %}
+
+{% block content %}
+<h2>Role: c_low</h2>
+<p>Your endowment:  {{ endowment }}</p>
+
+<form method="post">
+    {{ formfields }}
+    <input type="submit" value="Submit">
+</form>
+{% endblock %}

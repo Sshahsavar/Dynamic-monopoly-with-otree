@@ -1,0 +1,15 @@
+{% extends "global/Page.html" %}
+{% block content %}
+<h2>Results</h2>
+<p>Your role: {{ role }}</p>
+<p>Your payoff: {{ payoff }}</p>
+
+{% if role == "firm" %}
+  <p>Firm profit (group): {{ group_firm_profit }}</p>
+{% endif %}
+
+<form method="post">
+    {{ formfields }}
+    <input type="submit" value="Continue">
+</form>
+{% endblock %}

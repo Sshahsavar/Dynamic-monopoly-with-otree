@@ -1,0 +1,18 @@
+{% extends "global/Page.html" %}
+
+{% block content %}
+<h2>Role: Firm</h2>
+<p>Your endowment:  {{ endowment }}</p>
+<p>Cost: 600</p>
+
+<h3>Choices of Consumers:</h3>
+<ul>
+    <li>c_low → price_1: {{ c_low_price_1 }}, price_2: {{ c_low_price_2 }}</li>
+    <li>c_high → price_1: {{ c_high_price_1 }}, price_2: {{ c_high_price_2 }}</li>
+</ul>
+
+<form method="post">
+    {{ formfields }}
+    <input type="submit" value="Submit">
+</form>
+{% endblock %}
