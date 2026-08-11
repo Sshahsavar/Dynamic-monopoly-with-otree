@@ -29,7 +29,7 @@ This project implements an experimental platform where human subjects or automat
 │   ├── __init__.py          # Page sequence, models, and subsession/group/player logic
 │   ├── Decision.html        # Seller/buyer decision interface
 │   ├── Results.html         # Round payoff and transaction feedback page
-│   └── Instructions.html    # Participant instructions
-├── settings.py              # oTree configuration and session configurations
-├── requirements.txt         # Project dependencies
+│   ├── Instructions.html    # Participant instructions
+│   ├── settings.py              # oTree configuration and session configurations
+│   └── requirements.txt         # Project dependencies
 └── README.md                # Project documentation
